@@ -1,0 +1,23 @@
+# Rust / Cargo / Trunk
+target/
+dist/
+Cargo.lock
+
+# Generated Tailwind CSS
+src/styles/tailwind.generated.css
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/

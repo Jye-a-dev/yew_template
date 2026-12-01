@@ -1,0 +1,25 @@
+[package]
+name = "yew_template"
+version = "0.1.0"
+edition = "2024"
+description = "Production-ready Yew (Rust Wasm CSR) + Tailwind CSS v4 frontend template"
+
+[dependencies]
+gloo = "0.13.0"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+validator = { version = "0.21.0", features = ["derive"] }
+wasm-bindgen = "0.2.130"
+web-sys = { version = "0.3.107", features = [
+    "HtmlInputElement",
+    "HtmlSelectElement",
+    "HtmlTextAreaElement",
+    "Window",
+] }
+yew = { version = "0.23.0", features = ["csr"] }
+yew-router = "0.20.0"
+
+[profile.release]
+lto = true
+opt-level = "s"
+codegen-units = 1

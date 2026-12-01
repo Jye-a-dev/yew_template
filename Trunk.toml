@@ -1,0 +1,12 @@
+[build]
+target = "index.html"
+dist = "dist"
+public_url = "/"
+
+[watch]
+watch = ["src", "index.html"]
+ignore = ["dist", "target", "node_modules"]
+
+[serve]
+addresses = ["0.0.0.0"]
+open = false
